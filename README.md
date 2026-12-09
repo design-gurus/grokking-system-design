@@ -154,6 +154,7 @@ System design is one round in a loop. These free guides from DesignGurus.io cove
 | [Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels) | Engineering ladders at 17 companies, how levels map across them, and what interviews expect at each level |
 | [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles) | All 16 principles with interview questions, sample answers, and how the Amazon loop works |
 | [Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview) | The forward deployed engineer loop, the decomposition round, and company loops at Palantir, OpenAI, Anthropic, and Google |
+| [Forward Deployed Engineer Roadmap](https://github.com/design-gurus/forward-deployed-engineer-roadmap) | Every lesson of the FDE interview in order, step by step, with Anthropic and Google FDE tracks |
 | [Solutions Architect Interview](https://github.com/design-gurus/solutions-architect-interview) | Architecture design, customer discovery, and presentation rounds, with loops at the major cloud and data companies |
 | [Mobile System Design Interview](https://github.com/design-gurus/mobile-system-design-interview) | The client side of system design for iOS and Android: offline sync, caching, push, performance, and eight question walkthroughs |
 | [DevOps and SRE Interview](https://github.com/design-gurus/devops-sre-interview) | The loop round by round: troubleshooting, Linux and networking, SRE system design, and incident response |
