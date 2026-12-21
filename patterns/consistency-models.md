@@ -20,11 +20,11 @@ Every model answers the same question: once a write has happened, which later re
 The models form one line, and moving along it is always the same trade:
 
 ```mermaid
-flowchart LR
+flowchart TB
+    C1["More coordination:<br/>higher latency,<br/>less availability"] -.-> L
     L["Linearizable<br/>every read sees<br/>the latest write"] --> SQ["Sequential<br/>everyone sees<br/>the same order"]
     SQ --> CA["Causal<br/>related writes<br/>stay in order"]
     CA --> EV["Eventual<br/>replicas converge,<br/>eventually"]
-    L -.-> C1["More coordination:<br/>higher latency,<br/>less availability"]
     EV -.-> C2["Less coordination:<br/>lower latency,<br/>more availability"]
 ```
 

@@ -10,10 +10,10 @@
 A bounded dataset has a known end, so a batch job can read all of it before it answers. An unbounded stream never ends, so a stream job must decide when it has seen "enough" to emit a result. That one difference explains almost every hard part of streaming.
 
 ```mermaid
-flowchart LR
+flowchart TB
     E[Events] --> K[(Kafka log)]
-    K --> SP[Stream processor] --> RT[(Real-time view, seconds fresh)]
-    K --> DL[(Data lake)] --> BP[Batch job] --> BV[(Batch view, hours fresh, exact)]
+    K --> SP[Stream processor] --> RT[("Real-time view<br/>seconds fresh")]
+    K --> DL[(Data lake)] --> BP[Batch job] --> BV[("Batch view<br/>hours fresh, exact")]
 ```
 
 ## When to use it

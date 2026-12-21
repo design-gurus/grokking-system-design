@@ -11,8 +11,8 @@ The two ideas are separate. Event sourcing is about what you store. CQRS is abou
 ## How it works
 
 ```mermaid
-flowchart LR
-    C[Command] --> V[Validate against current state]
+flowchart TB
+    C[Command] --> V["Validate against<br/>current state"]
     V --> E[(Append-only event log)]
     E --> P1[Projector] --> R1[(SQL read model)]
     E --> P2[Projector] --> R2[(Search index)]
