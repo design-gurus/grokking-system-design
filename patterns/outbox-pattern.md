@@ -46,7 +46,7 @@ sequenceDiagram
     participant DB as Database
     participant R as Relay
     participant Q as Queue
-    S->>DB: one transaction: update order + insert outbox row
+    S->>DB: one transaction:<br/>update order + insert outbox row
     R->>DB: read unsent outbox rows
     R->>Q: publish event
     R->>DB: mark rows sent

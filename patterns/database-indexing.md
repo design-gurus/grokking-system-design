@@ -9,13 +9,13 @@ An index is a separate, sorted (or hashed) structure that maps column values to 
 An index buys reads and charges writes. Both halves belong in the answer:
 
 ```mermaid
-flowchart LR
-    Q["query filtering<br/>on one column"] --> C{"is there an index<br/>on that column?"}
+flowchart TB
+    Q["Query filtering<br/>on one column"] --> C{"Is there an index<br/>on that column?"}
     C -->|no| FS["Full table scan:<br/>read every row"]
     C -->|yes| IX["B-tree on the column"]
     IX -->|"a few levels<br/>of comparisons"| PTR["Row location"]
     PTR --> ROW["Read one row"]
-    W["Every insert, update<br/>and delete"] -.->|"must also maintain<br/>every index on the table"| IX
+    W["Every insert, update<br/>and delete"] -.->|"must also maintain<br/>every index"| IX
 ```
 
 ## When to use it
