@@ -4,7 +4,7 @@
 
 The pages you reread the week before an interview. Patterns teach you how something works and questions give you practice. These sheets are what you carry into the room.
 
-To read or print them offline, **[download 27 of the sheets and 4 study plans as one free PDF](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**.
+To read or print them offline, **[download all 35 sheets and 8 study plans as one free PDF](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**.
 
 They are also the most-read pages in this repo. Four of the six most-viewed content pages are cheat sheets, which is why the collection keeps growing.
 
