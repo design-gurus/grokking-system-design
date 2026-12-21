@@ -11,7 +11,7 @@ Most candidates prepare by memorizing answers to a list of questions, then meet 
 
 **30 patterns · 59 questions · 122 company guides · 19 deep dives · 35 cheat sheets · 8 roadmaps · 146 diagrams**
 
-Prefer to read offline? **[Download the free cheat sheet PDF](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**, 27 cheat sheets and 4 study plans in one file.
+Prefer to read offline? **[Download the free cheat sheet PDF](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**, all 35 cheat sheets and 8 study plans in one file.
 
 ## Start here
 
@@ -57,11 +57,13 @@ Full breakdown, with what to say at each step and the common failure in each: [t
 
 If you read only five things here, read these.
 
-1. [The interview framework](cheat-sheets/interview-framework.md), the structure above in full.
-2. [Caching](patterns/caching.md), the pattern that appears in almost every design.
-3. [Design TinyURL](questions/design-tinyurl.md), the walkthrough to read first.
+1. [6-week study plan](roadmaps/6-week-plan.md), the plan most readers follow.
+2. [The interview framework](cheat-sheets/interview-framework.md), the structure above in full.
+3. [Caching](patterns/caching.md), the pattern that appears in almost every design.
 4. [Back-of-the-envelope estimation](cheat-sheets/estimation.md), the numbers worth memorizing.
-5. [Non-functional requirements](cheat-sheets/non-functional-requirements.md), the vocabulary interviewers grade you on.
+5. [1-day plan](roadmaps/1-day-plan.md), when the interview is tomorrow.
+
+The walkthrough to read first is [Design TinyURL](questions/design-tinyurl.md).
 
 ## Core building blocks (patterns)
 
@@ -141,38 +143,7 @@ New to the vocabulary? Start with the [glossary](glossary.md).
 
 ## More free interview guides
 
-System design is one round in a loop. These free guides from DesignGurus.io cover the other rounds and the topics that sit next to this repository. Each one follows the same format: short pages, tables, and a question bank.
-
-| Guide | What it covers |
-|-------|----------------|
-| [System Design Numbers](https://github.com/design-gurus/system-design-numbers) | Latency numbers, powers of two, availability tables, traffic formulas, and ten worked capacity estimations |
-| [API Design Interview](https://github.com/design-gurus/api-design-interview) | A six-step method for the API design round, the core concepts, and eight question walkthroughs |
-| [Frontend System Design Interview](https://github.com/design-gurus/frontend-system-design-interview) | The client side of system design: rendering, state, caching, performance, and eight question walkthroughs |
-| [Microservices Interview Questions](https://github.com/design-gurus/microservices-interview-questions) | About 100 questions with short model answers, from service boundaries to sagas and migration |
-| [Staff Engineer Interview](https://github.com/design-gurus/staff-engineer-interview) | What changes at staff level: the loop, system design at staff scope, the project deep dive, and down-leveling |
-| [Engineering Manager Interview](https://github.com/design-gurus/engineering-manager-interview) | The manager loop round by round: people management, project retrospective, behavioral, and system design for managers |
-| [Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels) | Engineering ladders at 17 companies, how levels map across them, and what interviews expect at each level |
-| [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles) | All 16 principles with interview questions, sample answers, and how the Amazon loop works |
-| [Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview) | The forward deployed engineer loop, the decomposition round, and company loops at Palantir, OpenAI, Anthropic, and Google |
-| [Forward Deployed Engineer Roadmap](https://github.com/design-gurus/forward-deployed-engineer-roadmap) | Every lesson of the FDE interview in order, step by step, with Anthropic and Google FDE tracks |
-| [Solutions Architect Interview](https://github.com/design-gurus/solutions-architect-interview) | Architecture design, customer discovery, and presentation rounds, with loops at the major cloud and data companies |
-| [Mobile System Design Interview](https://github.com/design-gurus/mobile-system-design-interview) | The client side of system design for iOS and Android: offline sync, caching, push, performance, and eight question walkthroughs |
-| [DevOps and SRE Interview](https://github.com/design-gurus/devops-sre-interview) | The loop round by round: troubleshooting, Linux and networking, SRE system design, and incident response |
-| [Data Engineering Interview](https://github.com/design-gurus/data-engineering-interview) | SQL, data modeling, and pipeline design rounds, with six pipeline design walkthroughs |
-| [Concurrency Interview](https://github.com/design-gurus/concurrency-interview) | Core concepts and nine classic problems solved in Java, Python, and Go |
-
-Eight more guides cover the whole loop at one company each: the process, coding, system design, behavioral, levels, and a question bank.
-
-| Company guide | What it covers |
-|---------------|----------------|
-| [Google Interview Guide](https://github.com/design-gurus/google-interview-guide) | The Google loop round by round, with a question bank and a four-week plan |
-| [Meta Interview Guide](https://github.com/design-gurus/meta-interview-guide) | The Meta loop round by round, with a question bank and a four-week plan |
-| [Amazon Interview Guide](https://github.com/design-gurus/amazon-interview-guide) | The Amazon loop round by round, with a question bank and a four-week plan |
-| [Microsoft Interview Guide](https://github.com/design-gurus/microsoft-interview-guide) | The Microsoft loop round by round, with a question bank and a four-week plan |
-| [Apple Interview Guide](https://github.com/design-gurus/apple-interview-guide) | The Apple loop round by round, with a question bank and a four-week plan |
-| [Netflix Interview Guide](https://github.com/design-gurus/netflix-interview-guide) | The Netflix loop round by round, with a question bank and a four-week plan |
-| [OpenAI Interview Guide](https://github.com/design-gurus/openai-interview-guide) | The OpenAI loop round by round, with a question bank and a four-week plan |
-| [Anthropic Interview Guide](https://github.com/design-gurus/anthropic-interview-guide) | The Anthropic loop round by round, with a question bank and a four-week plan |
+System design is one round in a loop. DesignGurus.io keeps 28 more free guides in the same format for the other rounds and the topics next to this one: [API](https://github.com/design-gurus/api-design-interview), [frontend](https://github.com/design-gurus/frontend-system-design-interview) and [mobile](https://github.com/design-gurus/mobile-system-design-interview) system design, [microservices](https://github.com/design-gurus/microservices-interview-questions), [staff engineer](https://github.com/design-gurus/staff-engineer-interview) and [engineering manager](https://github.com/design-gurus/engineering-manager-interview) loops, [software engineer levels](https://github.com/design-gurus/software-engineer-levels), and company guides for Google, Meta, Amazon, Microsoft, Apple, Netflix, OpenAI and Anthropic. The full list, grouped by round, role and company, is on the [design-gurus profile page](https://github.com/design-gurus).
 
 ## Go deeper: the full course
 
@@ -206,7 +177,7 @@ The name now appears on several resources, which makes the original hard to iden
 
 There is no PDF, ebook, or printed book of the Grokking the System Design Interview course, and there never has been. The PDF files that circulate online are unofficial copies of an old version of the course. They are missing the newer lessons and every fix made since they were created.
 
-There is one free, official PDF: **[Grokking System Design: Free Cheat Sheets](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**. It collects the 27 cheat sheets and 4 study plans from this repository into one file for offline reading and printing. It is the free companion reference, not the course. Each new edition is published under [Releases](https://github.com/design-gurus/grokking-system-design/releases).
+There is one free, official PDF: **[Grokking System Design: Free Cheat Sheets](https://github.com/design-gurus/grokking-system-design/releases/latest/download/grokking-system-design-cheat-sheets.pdf)**. It collects all 35 cheat sheets and 8 study plans from this repository into one file for offline reading and printing. It is the free companion reference, not the course. Each new edition is published under [Releases](https://github.com/design-gurus/grokking-system-design/releases).
 
 This repository is the official free way to read the material: every pattern guide, question, and cheat sheet here is free in your browser, no account needed. The full, current course is online at [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=readme). For more detail, see [Is there a free official download?](https://www.designgurus.io/answers/detail/grokking-system-design-pdf-is-there-a-free-official-download?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=readme)
 
